@@ -1,5 +1,5 @@
 <h1 align="center">LifeCanvasOS</h1>
-<p align="center"><b>Every day is an adventure.</b><br>Your personal AI operating system for experiences, food, travel, culture, community, publishing and getting things done.</p>
+<p align="center"><b>Every day is an adventure.</b><br>Your personal AI operating system for experiences, food, sports, travel, culture, community, publishing and getting things done.</p>
 
 <p align="center"><img src="docs/screenshots/05-today-live.png" alt="LifeCanvasOS Today" width="100%"></p>
 
@@ -25,7 +25,7 @@ LifeCanvasOS finds things worth doing, plans them around your tastes and budget,
 | --- | --- |
 | **Live answers** | Results come from real providers, each with attribution, a source link and the time it was retrieved. |
 | **Honest states** | A provider that is not connected says so. Prices and availability appear only when the provider supplies them. |
-| **One request, many specialists** | Entertainment, dining, travel, culture, community, research and writing agents work in parallel. |
+| **One request, many specialists** | Entertainment, sports,  dining, travel, culture, community, research and writing agents work in parallel. |
 | **Plans that fit your budget** | Tell it what you can spend; it picks the best combination that stays under the limit. |
 | **You stay in control** | Nothing is posted, sent, booked or paid for without your approval of the exact details. |
 | **Agents that plan together** | Members' agents negotiate a meetup that fits everyone, sharing verdicts instead of private budgets or calendars. |
