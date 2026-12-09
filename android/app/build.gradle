@@ -1,19 +1,40 @@
 plugins { id 'com.android.application' }
+// Supply upload-key credentials via the local environment, never in Git.
+def signingEnv = ['ANDROID_KEYSTORE', 'ANDROID_STORE_PASSWORD', 'ANDROID_KEY_ALIAS', 'ANDROID_KEY_PASSWORD']
+def signingValues = signingEnv.collect { System.getenv(it) }
+def signingReady = signingValues.every { it != null && !it.isEmpty() }
+if (signingValues.any { it != null && !it.isEmpty() } && !signingReady) {
+    throw new GradleException('Set all four ANDROID_* signing variables or none.')
+}
+
 android {
     namespace 'com.lifecanvas.android'
-    compileSdk 35
+    compileSdk 36
     defaultConfig {
         applicationId 'com.lifecanvas.android'
         minSdk 26
-        targetSdk 35
-        versionCode 1
-        versionName '1.0.0'
+        targetSdk 36
+        versionCode 2
+        versionName '1.0.1'
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
         manifestPlaceholders = [allowCleartext: 'false']
     }
+    signingConfigs {
+        if (signingReady) {
+            upload {
+                storeFile file(System.getenv('ANDROID_KEYSTORE'))
+                storePassword System.getenv('ANDROID_STORE_PASSWORD')
+                keyAlias System.getenv('ANDROID_KEY_ALIAS')
+                keyPassword System.getenv('ANDROID_KEY_PASSWORD')
+            }
+        }
+    }
     buildTypes {
         debug { manifestPlaceholders = [allowCleartext: 'true'] }
-        release { minifyEnabled false }
+        release {
+            minifyEnabled false
+            if (signingReady) signingConfig signingConfigs.upload
+        }
     }
     buildFeatures { buildConfig true }
     compileOptions {
