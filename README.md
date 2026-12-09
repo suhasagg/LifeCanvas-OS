@@ -5,6 +5,12 @@
 
 LifeCanvasOS finds things worth doing, plans them around your tastes and budget, and carries them out across your apps, with your approval at every step that leaves the product.
 
+## Android edition
+
+[Android application source and mobile screenshot gallery](android/README.md) · [Mobile UI previews](android/screenshots/web-preview/)
+
+The Android client reuses the responsive LifeCanvas interface. The gallery shows real mobile web captures; device screenshots and verified APK builds are pending.
+
 ## Contents
 
 - [Why LifeCanvasOS](#why-lifecanvasos)

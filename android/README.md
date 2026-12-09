@@ -2,6 +2,18 @@
 
 Android application (Java, Android 7.0+, SDK 35) using the existing responsive LifeCanvas web client and the existing FastAPI/LangGraph backend. This is a server-connected WebView application, not a rewrite in Jetpack Compose and not an offline AI runtime.
 
+## Mobile interface screenshots
+
+These are actual screenshots of the running LifeCanvas web application at a phone-sized Chromium viewport (390 px), captured by the existing Playwright screenshot suite. The Android application embeds this same responsive web client. They are **web-client previews, not captures from an installed Android APK**; the native toolbar, system status bar and device-specific behavior are not shown. APK build and Android device verification are pending.
+
+<table>
+<tr><td width="50%" valign="top"><img src="screenshots/web-preview/today.png" width="320" alt="Today dashboard"><br><b>Today dashboard</b></td><td width="50%" valign="top"><img src="screenshots/web-preview/concierge.png" width="320" alt="AI concierge"><br><b>AI concierge</b></td></tr>
+<tr><td width="50%" valign="top"><img src="screenshots/web-preview/dining.png" width="320" alt="Food and dining"><br><b>Food and dining</b></td><td width="50%" valign="top"><img src="screenshots/web-preview/actions.png" width="320" alt="Action center"><br><b>Action center</b></td></tr>
+<tr><td width="50%" valign="top"><img src="screenshots/web-preview/connections.png" width="320" alt="App connections"><br><b>App connections</b></td><td width="50%" valign="top">See the <a href="../docs/GALLERY.md">complete product gallery</a> for additional workflows.</td></tr>
+</table>
+
+For authentic Android captures after a successful build, install the APK on a device or emulator, sign in using a test account, navigate to the target screen, and run `adb exec-out screencap -p > android/screenshots/device/today.png` after creating the directory. Review screenshots for personal information before committing. Keep native captures separate from web previews.
+
 ## Run the backend
 
 From the repository root:
