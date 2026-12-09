@@ -405,3 +405,8 @@ Details: [Security](docs/SECURITY.md).
 ## License
 
 MIT
+
+
+## Native Android task screens
+
+Explore 30 dedicated Android task-preparation screens with searchable navigation, local drafts, and explicit handoff to the original workspace. [Screen inventory and build instructions](android/SCREENS.md) · [Android emulator gallery](docs/android/GALLERY.md) · [Android builds](https://github.com/suhasagg/LifeCanvas-OS/actions/workflows/android.yml).
